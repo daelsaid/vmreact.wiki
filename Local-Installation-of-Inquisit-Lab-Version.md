@@ -6,4 +6,14 @@
 
 
 ## Setting up Script directory with grader, task scripts, and output directories for participant data 
-1. under the master branch of this repository, 
+1. under the master branch of this repository, download the zip file and save it to your computer
+2. move the zipped file to your desktop,unzip it, and rename the folder “inquisit task”
+3. open up the inquisit workflow script in the main folder and change the two following variables
+
+inquisit_dir (/Users/[their computer name]/Desktop/ 
+grader_script (/Users/[their computer name]/Desktop/)
+
+TO RUN:
+1. open terminal
+2. drag full_inquisit_wkflw_all_sites.sh  into a terminal window (enter the appropriate arguments as noted in the readme and usage function).
+3. Task runs, reorganizes data, converts to CSV/readable format and scores everything. 
