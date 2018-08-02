@@ -10,8 +10,9 @@
 2. move the zipped file to your desktop,unzip it, and rename the folder “inquisit task”
 3. open up the inquisit workflow script in the main folder and change the two following variables
 
-inquisit_dir (/Users/[their computer name]/Desktop/ 
-grader_script (/Users/[their computer name]/Desktop/)
+inquisit_dir=/Users/[their computer name]/Desktop/
+
+grader_script= /Users/[their computer name]/Desktop/
 
 TO RUN:
 1. open terminal
