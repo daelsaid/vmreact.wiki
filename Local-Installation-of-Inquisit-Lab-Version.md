@@ -11,22 +11,25 @@
 1. Under the main [master repository]((https://github.com/daelsaid/vmreact)) click the green button "clone or download". 
 2. Click Download Zip-- this will likely save in your downloads folder. Move it to the desktop and unzip the folder
 
-**## VMREACT folder**
+## **VMREACT folder**
 1. Rename downloaded folder to vmreact
-2. open up a terminal window and type:
+2. open up a terminal window and type the following:
 
-cd [path to desktop vmreact folder]
+_cd [path to vmreact folder on desktop]_
 
-3. type pwd to get your current working directory
+_pwd_ [type pwd to get your current working directory]
+
 4. open the script named vmreact_local_lab_main_workflow_all_sites.sh in any text editor
 5. Change the following variables that are defined at the top of the script: 
 
-inquisit_dir=[path to your desktop]/vmreact_local_lab_workflow/
 
-grader_script=[path to your desktop]/vmreact/vmreact-master/scripts/grader/
+#path to grader script
+grader_script="/Users/_[your computer's name]_/Desktop/vmreact/vmreact-master/vmreact_local_lab_workflow/scripts/grader/"
 
+#main inquisit directory
+inquisit_dir='/Users/_[your computer's name]_/Desktop/vmreact/vmreact_local_lab_main_workflow_all_sites.sh
 
-TO RUN:
+## TO RUN:
 1. open terminal
 2. drag full_inquisit_wkflw_all_sites.sh  into a terminal window (enter the appropriate arguments as noted in the readme and usage function).
 3. Task runs, reorganizes data, converts to CSV/readable format and scores everything. 
