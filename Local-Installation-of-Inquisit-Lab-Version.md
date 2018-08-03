@@ -6,16 +6,25 @@
 
 
 ## Setting up Script directory with grader, task scripts, and output directories for participant data 
-1. under the master branch of this repository (https://github.com/daelsaid/vmreact) download all the scripts by pressing the button at the top right- download and zip. 
-2. This will likely be in your downloads folder
-3. Move the zipped file to your desktop and unzip it. 
 
-## VMREACT folder
-1. In this folder you will see several directo open up the inquisit workflow script in the main folder (vmreaact_local_lab_main_workflow.sh) and change the two following variables
+1. Clone or download 
+1. Under the main [master repository]((https://github.com/daelsaid/vmreact)) click the green button "clone or download". 
+2. Click Download Zip-- this will likely save in your downloads folder. Move it to the desktop and unzip the folder
 
-inquisit_dir=/Users/[their computer name]/Desktop/
+**## VMREACT folder**
+1. Rename downloaded folder to vmreact
+2. open up a terminal window and type:
 
-grader_script= /Users/[their computer name]/Desktop/
+cd [path to desktop vmreact folder]
+
+3. type pwd to get your current working directory
+4. open the script named vmreact_local_lab_main_workflow_all_sites.sh in any text editor
+5. Change the following variables that are defined at the top of the script: 
+
+inquisit_dir=[path to your desktop]/vmreact_local_lab_workflow/
+
+grader_script=[path to your desktop]/vmreact/vmreact-master/scripts/grader/
+
 
 TO RUN:
 1. open terminal
