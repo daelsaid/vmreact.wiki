@@ -16,3 +16,5 @@ to run the script: `bash activate_conda.sh`
 3.The environment name should be listed next to your computer name
 
 **(vmreact_conda)** [08.23.2018.00:10.dawlat_local]
+* Activating the environment:` source activate vmreact_conda`
+* Deactivation/Exiting the environment: `source deactivate`
