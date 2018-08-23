@@ -1,4 +1,11 @@
-vmreact/pre-requirements
+## Activating your vmreact_conda environment
+
+`**vmreact/pre-requirements/Miniconda2-latest-MacOSX-x86_64.sh **`
+- Miniconda Mac installation script
+
+
+**`vmreact/activate_conda_env.sh `**
+
 1. run the miniconda activation script : activate_conda_env.sh
 * Make sure you are in the main vmreact directory
 
