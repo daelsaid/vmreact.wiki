@@ -9,7 +9,7 @@
 1. run the miniconda activation script : activate_conda_env.sh
 * Make sure you are in the main vmreact directory
 
-to run the script: `bash activate_conda.sh`
+to run the script: `bash activate_conda_env.sh`
 
 2. A successful installation will create a specific and isolated python environment with the appropriate dependencies needed to run the task
 
