@@ -5,11 +5,22 @@
 
 
 **`vmreact/activate_conda_env.sh `**
+* change dir to vmreact folder
 
-1. run the miniconda activation script : activate_conda_env.sh
+1. rename vmreact-master to vmreact and put on desktop 
+
+`cd ~/Desktop/vmreact`
+
+2. run the miniconda activation script : activate_conda_env.sh
+
 * Make sure you are in the main vmreact directory
 
 to run the script: `bash activate_conda_env.sh`
+
+
+* follow the instructions 
+* enter in this path when prompted
+
 
 2. A successful installation will create a specific and isolated python environment with the appropriate dependencies needed to run the task
 
