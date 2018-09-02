@@ -1,31 +1,22 @@
-## Activating your vmreact_conda environment
+## Installation and Activation of miniconda and the vmreact environment
 
-`**vmreact/pre-requirements/Miniconda2-latest-MacOSX-x86_64.sh **`
-- Miniconda Mac installation script
+1. Move (or save) the downloaded vmreact-master to your desktop
 
+2. Open up a terminal window and enter: `cd ~/Desktop/vmreact-master`
 
-**`vmreact/activate_conda_env.sh `**
-* change dir to vmreact folder
+3. Run the miniconda and vmreact environment activation script by entering this: ``./activate_conda_env.sh``
 
-1. rename vmreact-master to vmreact and put on desktop 
+> 3.1. installs miniconda in the pre-requirements directory  
+> 3.2. installation of all required packages  
+> 3.3. update conda to latest version  
+> 3.4. creation of the vmreact environment through the "vmreact_miniconda_env.yaml" in pre-requirements  
+> 3.5. running on setup.py to instsall the vmreact package  
 
-`cd ~/Desktop/vmreact`
+4. Once installed, you should have the listed environment appear to the left of your computer name
 
-2. run the miniconda activation script : activate_conda_env.sh
-
-* Make sure you are in the main vmreact directory
-
-to run the script: `bash activate_conda_env.sh`
-
-
-* follow the instructions 
-* enter in this path when prompted
+_``**(vmreact)** [08.23.2018.00:10.USER]``_
 
 
-2. A successful installation will create a specific and isolated python environment with the appropriate dependencies needed to run the task
-
-3.The environment name should be listed next to your computer name
-
-**(vmreact_conda)** [08.23.2018.00:10.dawlat_local]
-* Activating the environment:` source activate vmreact_conda`
-* Deactivation/Exiting the environment: `source deactivate`
+***
+* **Activating the vmreact environment:** ``source activate vmreact``
+* **Deactivation/Exiting the vmreact environment:** ``source deactivate``
