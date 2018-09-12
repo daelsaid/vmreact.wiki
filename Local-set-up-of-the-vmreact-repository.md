@@ -1,5 +1,5 @@
-## Setting up Script directory with grader, task scripts, and output directories for participant data 
+## Setting up the VMREACT package
 
-1. Clone or download  
-2. Under the main [master repository]((https://github.com/daelsaid/vmreact)) click the green button **"clone or download".**   
-3. Click **Download Zip**-- this will likely save in your downloads folder. Move it to the desktop and unzip the folder  
+1. Under the main [master repository]((https://github.com/daelsaid/vmreact)) click the green button **"clone or download".**  
+2. Click **Download Zip**-- this will likely save in your downloads folder.
+3. Move the downloaded repository to your desktop and unzip the package.
