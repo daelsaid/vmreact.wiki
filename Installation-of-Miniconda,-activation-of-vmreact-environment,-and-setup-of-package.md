@@ -2,7 +2,7 @@
 
 1. Move (or save) the downloaded vmreact-master to your desktop
 
-2. Open up a terminal window and enter: `cd ~/Desktop/vmreact-master`
+2. Open up a new terminal window and  enter: `cd ~/{HOME}/desktop/vmreact`
 
 3. Run the miniconda and vmreact environment activation script by entering this: ``./activate_conda_env.sh``
 
@@ -16,7 +16,6 @@
 
 _``**(vmreact)** [08.23.2018.00:10.USER]``_
 
-
 ***
-* **Activating the vmreact environment:** ``source activate vmreact``
+* **Activating the vmreact environment:** 	``source activate vmreact``
 * **Deactivation/Exiting the vmreact environment:** ``source deactivate``
