@@ -18,7 +18,7 @@
 Main parent directory organization for reference:  
 
 	├── README.md  
-	├── \_config.yml  
+	├── _config.yml  
 	├── activate_conda_env.sh  
 	├── ant_vmreact_binder-master  
 	├── installation.txt  
