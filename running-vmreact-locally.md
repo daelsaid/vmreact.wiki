@@ -1,6 +1,6 @@
 ### **TO ADMINISTER THE VMREACT TASK**:
 
-1. To run the local lab workflow, run the script: **vmreact_local_lab_main_workflow_all_sites.sh** by entering this into the already open terminal window:
+1. To run the local lab workflow, run the script: `vmreact_local_lab_main_workflow_all_sites.sh` by entering this into the already open terminal window:
 
 	`bash vmreact_local_lab_main_workflow_all_sites.sh` `subject number` `timepoint` `site of administration` `list_type`
 
