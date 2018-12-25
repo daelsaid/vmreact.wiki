@@ -19,11 +19,11 @@
 * **[[Running VMREACT Task|running vmreact locally]]**
 
 
-**Available Scripts**
-    * **[all best specific project scripts][master functions]**  
-    * **[mTURK directory][mturk]**  
-    * **[VMREACT latencies][vmreact latencies]**
-    * **[ANTr Extraction & latencies][ANTr latencies]**
+**Available Scripts**  
+    * **[all best specific project scripts][master functions]**    
+    * **[mTURK directory][mturk]**    
+    * **[VMREACT latencies][vmreact latencies]**  
+    * **[ANTr Extraction & latencies][ANTr latencies]**  
 
 
 [mturk]:https://github.com/daelsaid/vmreact/tree/master/vmreact-mturk
