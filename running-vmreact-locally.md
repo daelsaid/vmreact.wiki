@@ -10,7 +10,7 @@
 		list_type:  
 			* For Timepoint 1 administration: leave blank  
 			* For Timepoint 2 administration: 1, 2, 3, or 4  
-				* Timepoint 2 administration requires knowledge of list type administered at TP1  
+				* list type administered at TP1 needed for TP2
 
 2. After pressing enter, it may take a few seconds for the inquisit application to load, but will begin shortly thereafter.
 ---
