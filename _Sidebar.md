@@ -18,12 +18,12 @@
 * **[[Activating VMREACT Environment|Set up VMREACT environment]]**
 * **[[Running VMREACT Task|running vmreact locally]]**
 
-* Scripts and project directories
-    * **[[all best specific project scripts|master functions]]**  
-    * **[[mTURK directory|mturk]]**  
-    * **[[Post Grading|Post Grading]]**
-    * **[[VMREACT latencies|vmreact latencies]]**
-    * **[[ANTr Extraction & latencies| ANTr latencies]]**
+
+**Available Scripts**
+    * **[all best specific project scripts][master functions]**  
+    * **[mTURK directory][mturk]**  
+    * **[VMREACT latencies][vmreact latencies]**
+    * **[ANTr Extraction & latencies][ANTr latencies]**
 
 
 [mturk]:https://github.com/daelsaid/vmreact/tree/master/vmreact-mturk
