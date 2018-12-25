@@ -8,8 +8,6 @@
 
 	`./activate_conda_env.sh` or `bash activate_conda_env.sh`
 
----
-
 The following steps will take place:
 
 *3.1. Installation of miniconda2 under the pre-requirements directory  
