@@ -16,7 +16,7 @@
 * **[[Local Installation of Inquisit Lab|Local Installation of Inquisit Lab Version]]**
 * **[[Download and Setup of VMREACT Repository|Local set up of the vmreact repository]]**
 * **[[Activating VMREACT Environment|Set up VMREACT environment]]**
-* **[[Running VMREACT Task|running vmreact locally]]**
+* **[[Running VMREACT|running vmreact locally]]**
 
 
 **Available Scripts**  
